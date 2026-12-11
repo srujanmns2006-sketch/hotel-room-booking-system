@@ -1,0 +1,8 @@
+{
+  "name": "Villa Solis Suites",
+  "description": "Boutique hotel room booking, guest portal, and owner & admin dashboard for Villa Solis Suites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

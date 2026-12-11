@@ -1,0 +1,592 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Villa Solis Suites — Hotel Room Booking</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="15a6cd273befae78===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+        'success-container': '#D6F5E3',
+        'on-success-container': '#0B3D26',
+        'warning': '#8E4E00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEE2',
+        'on-warning-container': '#4C2700',
+        'light-primary': '#001F34',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#12354E',
+        'light-on-primary-container': '#7E9EBB',
+        'light-secondary': '#8E4E00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA858',
+        'light-on-secondary-container': '#723E00',
+        'light-tertiary': '#381202',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#532613',
+        'light-on-tertiary-container': '#CE8B71',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F3',
+        'light-on-background': '#251A08',
+        'light-surface': '#FFF8F3',
+        'light-surface-dim': '#EDD7BA',
+        'light-surface-bright': '#FFF8F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF2E3',
+        'light-surface-container': '#FFEBD2',
+        'light-surface-container-high': '#FBE5C8',
+        'light-surface-container-highest': '#F5DFC2',
+        'light-on-surface': '#251A08',
+        'light-surface-variant': '#DFE3EA',
+        'light-on-surface-variant': '#42474D',
+        'light-outline': '#73777E',
+        'light-outline-variant': '#C2C7CD',
+        'light-inverse-surface': '#3B2E1B',
+        'light-inverse-on-surface': '#FFEEDA',
+        'light-inverse-primary': '#AACAE9',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#AACAE9',
+        'dark-on-primary': '#0F334C',
+        'dark-primary-container': '#12354E',
+        'dark-on-primary-container': '#7E9EBB',
+        'dark-secondary': '#FFB778',
+        'dark-on-secondary': '#4C2700',
+        'dark-secondary-container': '#925000',
+        'dark-on-secondary-container': '#FFD4B2',
+        'dark-tertiary': '#FEB59A',
+        'dark-on-tertiary': '#502411',
+        'dark-tertiary-container': '#532613',
+        'dark-on-tertiary-container': '#CE8B71',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1C1203',
+        'dark-on-background': '#F5DFC2',
+        'dark-surface': '#1C1203',
+        'dark-surface-dim': '#1C1203',
+        'dark-surface-bright': '#443723',
+        'dark-surface-container-lowest': '#160C01',
+        'dark-surface-container-low': '#251A08',
+        'dark-surface-container': '#291E0B',
+        'dark-surface-container-high': '#342815',
+        'dark-surface-container-highest': '#40331F',
+        'dark-on-surface': '#F5DFC2',
+        'dark-surface-variant': '#42474D',
+        'dark-on-surface-variant': '#C2C7CD',
+        'dark-outline': '#8C9197',
+        'dark-outline-variant': '#42474D',
+        'dark-inverse-surface': '#F5DFC2',
+        'dark-inverse-on-surface': '#3B2E1B',
+        'dark-inverse-primary': '#42617C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Libre Bodoni"', 'sans-serif'],
+        'headline': ['"Libre Bodoni"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">villa</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-none">Villa Solis Suites</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Hotel Room Booking</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#rooms" class="text-label-lg text-light-primary border-b-2 border-light-secondary pb-1">
+            <span data-design-text-token="label-lg">Rooms &amp; Booking</span>
+          </a>
+          <a href="#booking-panel" class="text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">My Bookings</span>
+          </a>
+          <a href="#admin" class="text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Admin Desk</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-5 py-2.5 font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg" class="text-label-lg">Sign In</span>
+          </button>
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-body transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg" class="text-label-lg">Register</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="top" class="flex-1 max-w-[1200px] w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-section">
+
+      <!-- Hero Showcase -->
+      <section aria-label="Hotel Overview" class="relative rounded-md overflow-hidden border border-light-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUChvxtoBW2aR2ekMfKYW6skfA3QC8fiYviUC69vcW7ROAAuctFWbMSStcVx89O12StwT46TL8Ia7mTWj1xMj7l3FZ3Fj_xoZRFk39ZeeHYpDr5PdlvIkstodG6fNzfwd5RX9wkoeKD2Ya7JnHPIed9Zj5W3F2mOQrAb4nUIYqoFl_GPc1dJDxEgw8W9mh2rj1Q4TAlarOEGNkXvFuTHG7yPUjKNcWOKyq4b0yQF4PN-UoIWl143nmLA" alt="Sun-lit limestone courtyard at Villa Solis Suites" class="w-full h-[360px] object-cover" data-stitch-original-src="a163e9c2253146af===../../images/hero_courtyard.jpg">
+        <div class="absolute inset-0 bg-gradient-to-r from-light-primary/90 via-light-primary/70 to-light-primary/25 flex items-center">
+          <div class="p-gutter-xl max-w-xl flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="inline-flex w-fit items-center gap-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container px-3 py-1 text-label-sm">
+              4 Room Tiers · Instant Availability
+            </span>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+              Quiet courtyard stays, tailored to your schedule.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary/90 text-pretty max-w-prose">
+              Select from our Single, Double, Deluxe, and Suite rooms. Pick your dates below to calculate your stay and reserve immediately.
+            </p>
+            <div class="pt-1 flex items-center gap-gutter-md">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#rooms" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-secondary text-light-on-secondary px-6 py-3 font-body transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+                <span data-design-text-token="label-lg" class="text-label-lg">Browse Available Rooms</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Room Catalog (2x2 Grid) -->
+      <section id="rooms" class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Available Hotel Rooms
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Compare room numbers, nightly rates, and live availability across all four room types.
+            </p>
+          </div>
+
+          <!-- Room Type Filter Pills -->
+          <div role="group" aria-label="Filter by room type" class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" data-filter="All" class="filter-btn rounded-full bg-light-primary text-light-on-primary px-4 py-2 text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">All Rooms</span>
+            </button>
+            <button type="button" data-filter="Single Room" class="filter-btn rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Single</span>
+            </button>
+            <button type="button" data-filter="Double Room" class="filter-btn rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Double</span>
+            </button>
+            <button type="button" data-filter="Deluxe Room" class="filter-btn rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Deluxe</span>
+            </button>
+            <button type="button" data-filter="Suite Room" class="filter-btn rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Suite</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 2x2 Room Cards Grid -->
+        <div id="room-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+          <!-- Room 1: Single Room -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-room-type="Single Room" data-room-number="104" data-room-rate="145" class="room-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm flex flex-col justify-between transition-colors duration-state-change">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-L9Lek8cwR0knp0WPX72RsV7Q5EinM7JfZdceyyyXF0xvbiHNe4k5kAWgQYz7-eTJvsKXSU-YZ8elZH3k9YrNcN9pRaBJZhmwVy0SSZsYPwhsRO67E7W0B8cLY7OhcJBUGZTUKeL8RpE74cs9O4HPen5qLg7QpstkEhoNN6MIJIOH1esFSZ3QAipJBmjhuhw1ooUKKBOZqPfVzL2yBA3HsLsyaXQHe0jg2kazquWIQLxMkjCO" alt="Single Room 104 with queen bed and oak desk" class="w-full h-56 object-cover" data-stitch-original-src="6daf2a37490ea277===../../images/room_single.jpg">
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-1">
+                    <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Single Room</h3>
+                    <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">Room 104 · 1 Queen Bed · Garden Wing</p>
+                  </div>
+                  <!-- COMPONENT: badge-status-available -->
+                  <span data-component-id="badge-status-available" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 rounded-full bg-success-container text-on-success-container px-3 py-1 shrink-0">
+                    <span data-design-text-token="label-sm" class="text-label-sm">Available</span>
+                  </span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Quiet garden-facing room with a solid oak writing desk, espresso bar, and walk-in rain shower.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex items-baseline gap-1">
+                <span data-design-text-token="title-lg" class="font-body text-title-lg text-light-primary tabular-nums">$145.00</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">/ night</span>
+              </div>
+              <button type="button" onclick="selectRoom(&#39;Single Room&#39;, &#39;104&#39;, 145, this)" class="select-room-btn rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 text-label-lg font-body hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Select Room</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Room 2: Double Room -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-room-type="Double Room" data-room-number="208" data-room-rate="195" class="room-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm flex flex-col justify-between transition-colors duration-state-change">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxUaHySp-ohaTW7b0IY40Y3lWSGZGYicQyESVF0HYGcW55Ed_ER4TQ-J73ThxNxxSr2iUmd40VNEXH_uy45T3wdr94fR37jFkbFsMu5_O9xO0a3ebaRV1MJSHbsE-VcqkWrJvD9nHwyGsrnh4gbP0F4EjT2K9Q5nOKdOrAFcUTeWa8YSOJz4V8xPeK3XioVGfbid22-VoeKLa2zo-eOuzmoZKU2B3Gm7YQGcEk2cUiG-GFdXs" alt="Double Room 208 with two double beds" class="w-full h-56 object-cover" data-stitch-original-src="f3c818a3264dbba5===../../images/room_double.jpg">
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-1">
+                    <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Double Room</h3>
+                    <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">Room 208 · 2 Double Beds · Courtyard</p>
+                  </div>
+                  <span data-component-id="badge-status-available" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 rounded-full bg-success-container text-on-success-container px-3 py-1 shrink-0">
+                    <span data-design-text-token="label-sm" class="text-label-sm">Available</span>
+                  </span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Bright second-floor room with two tailored double beds, acoustic shutters, and seating alcove.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex items-baseline gap-1">
+                <span data-design-text-token="title-lg" class="font-body text-title-lg text-light-primary tabular-nums">$195.00</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">/ night</span>
+              </div>
+              <button type="button" onclick="selectRoom(&#39;Double Room&#39;, &#39;208&#39;, 195, this)" class="select-room-btn rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 text-label-lg font-body hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Select Room</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Room 3: Deluxe Room -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-room-type="Deluxe Room" data-room-number="304" data-room-rate="265" class="room-card h-full rounded-md bg-light-surface-container-lowest border-2 border-light-primary overflow-hidden shadow-sm flex flex-col justify-between transition-colors duration-state-change">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCvILfWtypuApP2B6ppbDTljVTjeSt0ic_MzjyOuiN9hmMXYo9ejmr6E8XW77PgrhEFyqE75BsTbZOQc4SaOuPodEPO9y8QefsHiAgwmHcQlOkJzZea23ci9NEEQKMt8R-ZeJPA63cMZ5X4SE0iheRrXxHJobqK7m4ltzGMEXqkW0mp7bJdJ3lyWblyPvwylC5NKI4Q4V7KZ3WMZUZife5OLJQ9cWCGFqW-9eLNDeXxeRmwwg9" alt="Deluxe Room 304 with king bed and French balcony doors" class="w-full h-56 object-cover" data-stitch-original-src="4385adc139644bdb===../../images/room_deluxe.jpg">
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-1">
+                    <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Deluxe Room</h3>
+                    <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">Room 304 · 1 King Bed · Balcony</p>
+                  </div>
+                  <span data-component-id="badge-status-available" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 rounded-full bg-success-container text-on-success-container px-3 py-1 shrink-0">
+                    <span data-design-text-token="label-sm" class="text-label-sm">Available</span>
+                  </span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Sun-lit corner room with tall French doors opening onto a private limestone balcony and soaking tub.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex items-baseline gap-1">
+                <span data-design-text-token="title-lg" class="font-body text-title-lg text-light-primary tabular-nums">$265.00</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">/ night</span>
+              </div>
+              <button type="button" onclick="selectRoom(&#39;Deluxe Room&#39;, &#39;304&#39;, 265, this)" class="select-room-btn rounded-full bg-light-secondary text-light-on-secondary px-5 py-2.5 text-label-lg font-body transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Selected</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Room 4: Suite Room -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-room-type="Suite Room" data-room-number="402" data-room-rate="390" class="room-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm flex flex-col justify-between transition-colors duration-state-change">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8bvnMAfcrof8MqFmKpl6Iz7Bnv0E5bx4Rkp6n448bgZGWwhDTje-VwBDhaCpnY8c6PWuXPq2K_PETySfLqN8XDvhUlfOvwb0XuIGaxGBJLjpb4zl7jIoSQUvkJLGDKcHw-ZS8uQgBrqgY5PZtVVDXBKKG-VMozQtizLMcPPqUyH5YCX2Ll9QTf1Dz8oOWIXC3U7ZFqFGaA0P3TnkyGu3jEEurZ2ae3S9siH4DU6wkiGqXJOs" alt="Suite Room 402 with separate living lounge and terrace" class="w-full h-56 object-cover" data-stitch-original-src="cadc8f40c9c1ddd7===../../images/room_suite.jpg">
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-1">
+                    <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Suite Room</h3>
+                    <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">Room 402 · King + Lounge · Terrace</p>
+                  </div>
+                  <span data-component-id="badge-status-available" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 rounded-full bg-success-container text-on-success-container px-3 py-1 shrink-0">
+                    <span data-design-text-token="label-sm" class="text-label-sm">Available</span>
+                  </span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Top-floor suite with a separate living salon, dining table for four, and panoramic rooftop terrace.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex items-baseline gap-1">
+                <span data-design-text-token="title-lg" class="font-body text-title-lg text-light-primary tabular-nums">$390.00</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">/ night</span>
+              </div>
+              <button type="button" onclick="selectRoom(&#39;Suite Room&#39;, &#39;402&#39;, 390, this)" class="select-room-btn rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 text-label-lg font-body hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Select Room</span>
+              </button>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Dedicated Booking & Automatic Total Calculation Section -->
+      <section id="booking-panel" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+          <!-- Left Column: Dates & Customer Details Form -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                Complete Your Reservation
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Enter your stay dates and guest contact details. Totals update automatically.
+              </p>
+            </div>
+
+            <form id="booking-form" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="text-label-lg text-light-on-surface">Check-in Date</span>
+                <input id="checkin-date" type="date" value="2026-12-18" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface font-mono focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="text-label-lg text-light-on-surface">Check-out Date</span>
+                <input id="checkout-date" type="date" value="2026-12-21" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface font-mono focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="sm:col-span-2 flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="text-label-lg text-light-on-surface">Customer Full Name</span>
+                <input id="guest-name" type="text" placeholder="Elena Vance" value="Elena Vance" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <!-- COMPONENT: input-field-icon -->
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="text-label-lg text-light-on-surface">Email Address</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">mail</span>
+                  <input id="guest-email" type="email" placeholder="elena.vance@domain.com" value="elena.vance@domain.com" inputmode="email" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </div>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="text-label-lg text-light-on-surface">Phone Number</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">call</span>
+                  <input id="guest-phone" type="tel" placeholder="+1 (415) 555-0194" value="+1 (415) 555-0194" inputmode="tel" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </div>
+              </label>
+            </form>
+          </div>
+
+          <!-- Right Column: Live Calculation Summary -->
+          <div class="lg:col-span-5 rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-md">
+                <div>
+                  <span data-design-text-token="label-sm" class="text-label-sm text-light-on-surface-variant">Selected Room</span>
+                  <h3 id="summary-room-title" data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Deluxe Room · #304</h3>
+                </div>
+                <span id="summary-rate-pill" data-design-text-token="label-sm" class="rounded-full bg-light-surface-container px-3 py-1 text-label-sm text-light-on-surface tabular-nums">$265.00 / night</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm text-body-md">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="text-light-on-surface-variant">Stay Duration</span>
+                  <span id="summary-nights" data-design-text-token="body-md" class="text-light-on-surface tabular-nums">3 nights</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="text-light-on-surface-variant">Room Subtotal</span>
+                  <span id="summary-subtotal" data-design-text-token="body-md" class="text-light-on-surface tabular-nums">$795.00</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="text-light-on-surface-variant">Hospitality Tax (10%)</span>
+                  <span id="summary-tax" data-design-text-token="body-md" class="text-light-on-surface tabular-nums">$79.50</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-md border-t border-light-outline-variant flex items-baseline justify-between">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Total Booking Amount</span>
+                <span id="summary-total" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">$874.50</span>
+              </div>
+            </div>
+
+            <!-- Inline Confirmation Banner (hidden until confirmed) -->
+            <div id="booking-confirmation" class="hidden rounded bg-success-container text-on-success-container p-gutter-md flex flex-col gap-1">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="label-lg" class="text-label-lg">Booking Confirmed · <span id="confirmed-id" class="font-mono">VSS-2026-4819</span></span>
+              </div>
+              <p data-design-text-token="body-md" class="text-body-md">Your room is held. Proceed to Payment to generate your booking receipt.</p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center gap-gutter-sm">
+              <button type="button" onclick="confirmBooking()" class="w-full sm:flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-body transition-colors duration-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg" class="text-label-lg">Confirm Booking</span>
+              </button>
+              <button type="button" onclick="cancelBookingForm()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-5 py-3 font-body transition-colors duration-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-lg" class="text-label-lg">Cancel</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low mt-auto">
+      <div class="max-w-[1200px] mx-auto px-page-margin py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-body-md text-light-on-surface-variant">
+        <span data-design-text-token="body-md">Villa Solis Suites · 240 Courtyard Lane · Front Desk 24/7</span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md">Hotel Room Booking System</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    let currentRoom = { type: 'Deluxe Room', number: '304', rate: 265 };
+
+    function calculateTotal() {
+      const checkInInput = document.getElementById('checkin-date');
+      const checkOutInput = document.getElementById('checkout-date');
+      const start = new Date(checkInInput.value);
+      const end = new Date(checkOutInput.value);
+      let nights = 1;
+      if (!isNaN(start.getTime()) && !isNaN(end.getTime())) {
+        const diff = Math.round((end - start) / (1000 * 60 * 60 * 24));
+        nights = diff > 0 ? diff : 1;
+      }
+
+      const subtotal = currentRoom.rate * nights;
+      const tax = subtotal * 0.10;
+      const total = subtotal + tax;
+
+      document.getElementById('summary-room-title').textContent = `${currentRoom.type} · #${currentRoom.number}`;
+      document.getElementById('summary-rate-pill').textContent = `$${currentRoom.rate.toFixed(2)} / night`;
+      document.getElementById('summary-nights').textContent = `${nights} ${nights === 1 ? 'night' : 'nights'}`;
+      document.getElementById('summary-subtotal').textContent = `$${subtotal.toFixed(2)}`;
+      document.getElementById('summary-tax').textContent = `$${tax.toFixed(2)}`;
+      document.getElementById('summary-total').textContent = `$${total.toFixed(2)}`;
+    }
+
+    function selectRoom(type, number, rate, btn) {
+      currentRoom = { type, number, rate };
+      document.querySelectorAll('.room-card').forEach(card => {
+        card.classList.remove('border-2', 'border-light-primary');
+        card.classList.add('border', 'border-light-outline-variant');
+        const cardBtn = card.querySelector('.select-room-btn');
+        cardBtn.classList.remove('bg-light-secondary', 'text-light-on-secondary');
+        cardBtn.classList.add('bg-light-primary', 'text-light-on-primary');
+        cardBtn.querySelector('span').textContent = 'Select Room';
+      });
+
+      const selectedCard = btn.closest('.room-card');
+      selectedCard.classList.remove('border', 'border-light-outline-variant');
+      selectedCard.classList.add('border-2', 'border-light-primary');
+      btn.classList.remove('bg-light-primary', 'text-light-on-primary');
+      btn.classList.add('bg-light-secondary', 'text-light-on-secondary');
+      btn.querySelector('span').textContent = 'Selected';
+
+      document.getElementById('booking-confirmation').classList.add('hidden');
+      calculateTotal();
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-light-primary', 'text-light-on-primary');
+          b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+        });
+        btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+        btn.classList.add('bg-light-primary', 'text-light-on-primary');
+
+        document.querySelectorAll('.room-card').forEach(card => {
+          if (filter === 'All' || card.getAttribute('data-room-type') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    document.getElementById('checkin-date').addEventListener('change', calculateTotal);
+    document.getElementById('checkout-date').addEventListener('change', calculateTotal);
+
+    function confirmBooking() {
+      const confirmation = document.getElementById('booking-confirmation');
+      const randomId = 'VSS-2026-' + Math.floor(1000 + Math.random() * 9000);
+      document.getElementById('confirmed-id').textContent = randomId;
+      confirmation.classList.remove('hidden');
+    }
+
+    function cancelBookingForm() {
+      document.getElementById('booking-confirmation').classList.add('hidden');
+      document.getElementById('guest-name').value = '';
+      document.getElementById('guest-email').value = '';
+      document.getElementById('guest-phone').value = '';
+    }
+
+    calculateTotal();
+  </script>
+
+
+</body></html>
